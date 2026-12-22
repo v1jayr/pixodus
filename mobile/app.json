@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Pixodus",
+    "slug": "pixodus",
+    "scheme": "pixodus",
+    "version": "0.1.0",
+    "platforms": ["ios"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.pixodus.app",
+      "supportsTablet": false
+    }
+  }
+}
